@@ -1,0 +1,10 @@
+opencv-python
+ultralytics
+numpy
+scipy
+filterpy
+lap
+matplotlib
+pandas
+torch
+torchvision
